@@ -8,7 +8,13 @@
   "foto": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/berenjena-negra-cajas-2026-10.jpg",
   "foto_tiktok": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/tiktok/prueba_berenjena-negra.jpg",
   "texto": "PRUEBA PRIVADA Tomafres. Berenjena negra.\n\nUna marca de Fresh Quality.",
-  "estado": "aprobada",
+  "estado": "publicada",
   "aprobada_por": "Manolo (prueba)",
-  "aprobada_el": "2026-12-08T20:53:02"
+  "aprobada_el": "2026-12-08T20:53:02",
+  "redes_hechas": {
+    "tiktok": {
+      "post_id": "-6556204593627774142",
+      "hora": "2026-12-08T20:54:21"
+    }
+  }
 }
