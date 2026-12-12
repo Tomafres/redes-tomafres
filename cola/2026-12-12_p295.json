@@ -9,7 +9,7 @@
   "foto": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/2026-12-12_p295.jpg",
   "foto_tiktok": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/tiktok/2026-12-12_p295.jpg",
   "texto": "Unos se suben a la parra y otros se van de rebajas. ¡En el campo nunca te aburres! 🫑🥒🍅\n\n📞 Venta solo a profesionales: +34 637 740 761\n\n#Tomafres #Almería #PreciosDelCampo #Lamuyo #Pepino\n\nUna marca de Fresh Quality.",
-  "estado": "aprobada",
+  "estado": "publicada",
   "aprobada_por": "Manolo",
   "aprobada_el": "2026-12-12T12:49:45",
   "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2026-12-12_p295.mp4",
@@ -21,6 +21,10 @@
     "instagram": {
       "post_id": "18028414748712532",
       "hora": "2026-12-12T20:05:10"
+    },
+    "tiktok": {
+      "post_id": "4738162389513751336",
+      "hora": "2026-12-12T20:05:14"
     }
   }
 }
