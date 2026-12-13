@@ -9,7 +9,7 @@
   "foto": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/2026-12-13_p307.jpg",
   "foto_tiktok": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/tiktok/2026-12-13_p307.jpg",
   "texto": "🐝 España acaba de proteger por ley a cuatro abejorros.\nEn nuestro tomate también trabajan abejorros: la flor no tiene néctar y solo ellos la hacen vibrar.\nLo contamos en el Blog de Tomafres 👉 https://tomafres.com/blogs/los-abejorros-ya-estan-protegidos-por-ley-asi-trabajan-en-el-tomate-de-tomafres\n📲 +34 637 740 761\nUna marca de Fresh Quality.",
-  "estado": "aprobada",
+  "estado": "publicada",
   "aprobada_por": "Manolo",
   "aprobada_el": "2026-12-12T20:46:24",
   "textos": {
@@ -25,6 +25,10 @@
     "instagram": {
       "post_id": "18119619686462369",
       "hora": "2026-12-13T11:10:10"
+    },
+    "threads": {
+      "post_id": "18137068144666990",
+      "hora": "2026-12-13T11:10:14"
     }
   }
 }
