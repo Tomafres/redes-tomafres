@@ -21,5 +21,12 @@
       "post_id": "113061630109355_1854710166654888",
       "hora": "2026-12-15T11:10:05"
     }
-  }
+  },
+  "errores": [
+    {
+      "red": "threads",
+      "motivo": "Windsor Threads: The requested resource does not exist",
+      "hora": "2026-12-15T11:10:10"
+    }
+  ]
 }
