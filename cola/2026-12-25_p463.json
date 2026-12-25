@@ -7,9 +7,15 @@
   "foto": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/2026-12-25_p463.jpg",
   "foto_tiktok": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/tiktok/2026-12-25_p463.jpg",
   "texto": "Nuestro árbol de Navidad trae las bolas de serie 🍅🎄 Que no os falte de nada en la mesa… y que el cuñado traiga el vino. ¡Feliz Navidad!\n\nProducción propia · Níjar (Almería)\n💬 WhatsApp: +34 637 740 761\n\n#Tomafres #FelizNavidad #Almería #Invernadero\n\nFresh Quality",
-  "estado": "aprobada",
+  "estado": "publicada",
   "aprobada_por": "Manolo",
   "aprobada_el": "2026-12-25T00:09:18",
   "de": null,
-  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2026-12-25_p463.mp4"
+  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2026-12-25_p463.mp4",
+  "redes_hechas": {
+    "tiktok": {
+      "post_id": "-8234405420400228312",
+      "hora": "2026-12-25T09:10:05"
+    }
+  }
 }
