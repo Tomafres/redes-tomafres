@@ -11,5 +11,11 @@
   "estado": "aprobada",
   "aprobada_por": "Manolo",
   "aprobada_el": "2026-12-27T20:16:46",
-  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2026-12-27_p475.mp4"
+  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2026-12-27_p475.mp4",
+  "redes_hechas": {
+    "facebook": {
+      "post_id": "113061630109355_1870301845095720",
+      "hora": "2026-12-27T21:05:04"
+    }
+  }
 }
