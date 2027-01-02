@@ -7,9 +7,15 @@
   "foto": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/2027-01-02_p547.jpg",
   "foto_tiktok": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/fotos/tiktok/2027-01-02_p547.jpg",
   "texto": "De aquí no sale nadie sin peinar 🥒 ¿Y tú, qué hiciste el día uno?\n\nProducción propia · Níjar (Almería)\n💬 WhatsApp: +34 637 740 761\n\n#Tomafres #Calabacín #Níjar #Invernadero\n\nFresh Quality",
-  "estado": "aprobada",
+  "estado": "publicada",
   "aprobada_por": "Manolo",
   "aprobada_el": "2027-01-02T07:14:38",
   "de": 546,
-  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2027-01-02_p547.mp4"
+  "video": "https://raw.githubusercontent.com/Tomafres/redes-tomafres/main/videos/2027-01-02_p547.mp4",
+  "redes_hechas": {
+    "tiktok": {
+      "post_id": "-6713503109599705990",
+      "hora": "2027-01-02T09:10:05"
+    }
+  }
 }
